@@ -5,8 +5,8 @@
 Give a web AI hands on your own computer. webai-claw turns a chat request into
 a local command, runs it on your machine, and returns the result to the chat.
 
-Supported AI chat sites: **DeepSeek** (`chat.deepseek.com`) and **Muse**
-(`muse.ai`).
+Supported AI chat sites: **DeepSeek** (`chat.deepseek.com`), **Muse**
+(`muse.ai`), and **Gemini** (`gemini.google.com`).
 
 ## What it does
 

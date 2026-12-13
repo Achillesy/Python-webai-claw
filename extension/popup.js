@@ -169,7 +169,7 @@ function render(st) {
   }
   if (hostOk && !tab) lines.push('Open a supported AI chat tab.');
   if (hostOk && tab && !tab.supported) {
-    lines.push('This tab is not a supported AI chat. Open DeepSeek or Muse.');
+    lines.push('This tab is not a supported AI chat. Open DeepSeek, Muse, or Gemini.');
   }
   var installedBuild = (typeof host.host_build === 'number') ? host.host_build : 0;
   if (hostOk && typeof expectedHostBuild === 'number' && installedBuild < expectedHostBuild) {

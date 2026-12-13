@@ -5,7 +5,21 @@ All notable changes to webai-claw. Format follows
 
 ## [Unreleased]
 
+### Added
+
+- Gemini (`gemini.google.com`) site adapter: rich-text composer
+  fill-back, localized send-button handling, attachment injection
+  into the page's document file input (never clicks the upload menu
+  item, so no OS file picker), and `/app` provisional-session
+  adoption. DOM signatures probed on the live site 2026-12-13;
+  end-to-end verification on a real machine still pending.
+
 ### Changed
+
+- Exec-result auto-send now waits up to 120s (was 10s) for the model
+  to finish generating before clicking Send, so a result that lands
+  mid-reply no longer degrades to fill-only on long thinks.
+- Removed a duplicated `scan()` call in the binding handler.
 
 - Onboarding: the "No Python yet?" install commands (Windows
   `winget install Python.Python.3.13`, macOS `xcode-select --install`)

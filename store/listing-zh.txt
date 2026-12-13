@@ -1,6 +1,6 @@
 给网页 AI 一双手，在你自己的电脑上干活。
 
-和 DeepSeek 或 Muse 对话，告诉它你想在自己的电脑上做什么。
+和 DeepSeek、Muse 或 Gemini 对话，告诉它你想在自己的电脑上做什么。
 AI 需要动手时，会写一条命令块；webai-claw 通过本机 host 执行这条命令，
 再把结果发回同一个对话。
 
@@ -9,6 +9,7 @@ AI 需要动手时，会写一条命令块；webai-claw 通过本机 host 执行
 支持的 AI 对话
 - DeepSeek：chat.deepseek.com
 - Muse：muse.ai
+- Gemini：gemini.google.com
 
 能做什么
 - 在网页 AI 对话里，直接在 macOS 或 Windows 上运行 shell 命令。
@@ -36,7 +37,7 @@ AI 需要动手时，会写一条命令块；webai-claw 通过本机 host 执行
 - 命令输出和上传的文件还是会发到你选的 AI 站点。发送敏感内容前请先检查。
 - 隐私政策：github.com/Achillesy/Python-webai-claw/blob/master/PRIVACY.md
 
-与 DeepSeek 或 Muse 没有任何隶属或背书关系。
+与 DeepSeek、Muse 或 Google 没有任何隶属或背书关系。
 
 免费使用（仅限非商业用途）。开源地址：
 github.com/Achillesy/Python-webai-claw

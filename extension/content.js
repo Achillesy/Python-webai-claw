@@ -458,7 +458,6 @@ function getPort() {
       bound = !!msg.bound;
       boundSession = bound ? normalizeSession(msg.session || '') : null;
       boundAi = bound ? (msg.ai || null) : null;
-      if (bound) scan();
       console.log('[webai-claw] binding ' + (bound ? 'active: ' + boundSession + ' / ' + boundAi : 'released'));
       if (bound) scan();
       return;
@@ -986,7 +985,10 @@ function fillBack(text, opts) {
 function maybeAutoSend() {
   sendWithRetry({
     tag: 'exec-result',
-    maxWaitMs: 10000,
+    // The result can land while the model is still generating (the
+    // block was emitted mid-reply); wait out a long think instead of
+    // degrading to fill-only after 10s.
+    maxWaitMs: 120000,
     intervalMs: 400,
     respectAuto: true,
     onSkip: function () { notifyWaiting('result-ready'); }

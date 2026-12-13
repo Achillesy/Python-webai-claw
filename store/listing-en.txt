@@ -1,6 +1,6 @@
 Give a web AI hands on your computer.
 
-Chat with DeepSeek or Muse and tell it what you want done on your own machine.
+Chat with DeepSeek, Muse, or Gemini and tell it what you want done on your own machine.
 When the AI needs to act, it writes a command block; webai-claw runs the command
 through a local host and returns the result to the same chat.
 
@@ -9,6 +9,7 @@ No API keys. No copy-pasting. No developer-operated relay server.
 SUPPORTED AI CHATS
 - DeepSeek: chat.deepseek.com
 - Muse: muse.ai
+- Gemini: gemini.google.com
 
 WHAT IT DOES
 - Run shell commands on macOS or Windows from a web AI chat.
@@ -39,7 +40,7 @@ PRIVACY AND SECURITY
   sensitive content before sending it.
 - Privacy policy: github.com/Achillesy/Python-webai-claw/blob/master/PRIVACY.md
 
-Not affiliated with or endorsed by DeepSeek or Muse.
+Not affiliated with or endorsed by DeepSeek, Muse, or Google.
 
 Free for non-commercial use. Open source:
 github.com/Achillesy/Python-webai-claw

@@ -5,8 +5,8 @@
 给网页 AI 一双手，在你自己的电脑上干活。webai-claw 把聊天里的请求变成
 一条本机命令，在你的电脑上执行，再把结果发回对话里。
 
-支持的 AI 对话站点：**DeepSeek**（`chat.deepseek.com`）和 **Muse**
-（`muse.ai`）。
+支持的 AI 对话站点：**DeepSeek**（`chat.deepseek.com`）、**Muse**
+（`muse.ai`）和 **Gemini**（`gemini.google.com`）。
 
 ## 能做什么
 

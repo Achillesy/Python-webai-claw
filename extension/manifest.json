@@ -21,18 +21,21 @@
         "adapter-check.js",
         "adapters/muse.js",
         "adapters/deepseek.js",
+        "adapters/gemini.js",
         "content.js"
       ],
       "matches": [
         "https://muse.ai/*",
-        "https://chat.deepseek.com/*"
+        "https://chat.deepseek.com/*",
+        "https://gemini.google.com/*"
       ],
       "run_at": "document_idle"
     }
   ],
   "host_permissions": [
     "https://muse.ai/*",
-    "https://chat.deepseek.com/*"
+    "https://chat.deepseek.com/*",
+    "https://gemini.google.com/*"
   ],
   "permissions": [
     "nativeMessaging",
